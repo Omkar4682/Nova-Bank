@@ -1,11 +1,7 @@
 Nova Banking  Application
 
 A secure and role-based Authenticated banking web application built using Django and MySQL that simulates  
-banking operations such as account Creation and permitions to Account , deposits, withdrawals, fund transfers, and transaction tracking ,Balance Checking .
-
-Live Demo
-https://novabanking.pythonanywhere.com/
-
+banking operations such as account Creation and permitions to Account , deposits, withdrawals, fund transfers, and transaction tracking ,Balance Checking Many More Operation Using Session Based Authentication
 Nova Banking Web Application
 
 Features
