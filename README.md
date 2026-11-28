@@ -132,3 +132,5 @@ LinkedIn:https://linkedin.com/in/omkar-date-04969435b
 
 ├── requirements.txt
 └── README.md
+ Live Demo:
+ https://novabanking.pythonanywhere.com/
