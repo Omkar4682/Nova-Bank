@@ -129,7 +129,6 @@ Date Omkar Pandharinath
 GitHub:https://github.com/Omkar4682?
 LinkedIn:https://linkedin.com/in/omkar-date-04969435b
 
-
 ├── requirements.txt
 └── README.md
  Live Demo:
