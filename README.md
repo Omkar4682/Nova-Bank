@@ -61,9 +61,7 @@ Clone Repository
 git clone https://github.com/Omkar4682/Nova-Bank.git
 
 Move to Project Directory
-
 cd YOUR-REPOSITORY-NAME
-
 Create Virtual Environment
 python -m venv venv
 
