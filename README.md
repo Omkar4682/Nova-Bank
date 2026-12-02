@@ -1,4 +1,4 @@
-Nova Banking Application
+Nova Banking Syatem
 
 A secure and role-based Authenticated banking web application built using Django and MySQL that simulates  
 banking operations such as account Creation and permitions to Account , deposits, withdrawals, fund transfers, and transaction tracking ,Balance Checking Many More Operation Using Session Based Authentication
